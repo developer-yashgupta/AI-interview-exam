@@ -1,0 +1,34 @@
+# Virtual Environment
+# Ignore the virtual environment folder
+.venv/
+venv/
+*.venv
+
+# Python cache files
+# Ignore compiled Python files and cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE configuration
+# Ignore common IDE-specific settings folders
+.vscode/
+.idea/
+
+# Operating System files
+# Ignore macOS system files
+.DS_Store
+# Ignore Windows thumbnail cache
+Thumbs.db
+
+# Environment variables
+# Ignore files containing sensitive keys or local configurations
+.env
+.env.*
+*.local
+
+# Data (if you have local data files you don't want to track)
+# data/
+# *.sqlite3
+# *.db
