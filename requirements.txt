@@ -1,0 +1,13 @@
+opencv-python
+deepface
+mediapipe
+SpeechRecognition
+PyAudio
+pyttsx3
+numpy
+Pillow
+reportlab
+vosk
+sounddevice
+soundfile
+protobuf<4
