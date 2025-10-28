@@ -28,7 +28,14 @@ Thumbs.db
 .env.*
 *.local
 
-# Data (if you have local data files you don't want to track)
-# data/
-# *.sqlite3
-# *.db
+# Data (exclude all generated data files)
+data/videos/
+data/audio/
+data/transcripts/
+data/reports/
+data/faces/
+data/*.db
+data/*.sqlite3
+*.avi
+*.wav
+*.mp4
